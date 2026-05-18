@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>对不起宝蓓</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 应用容器 -->
+    <div id="app" class="app">
+        <!-- 章节容器 -->
+        <div class="chapters-container" id="chaptersContainer">
+            <!-- 章节将通过JS动态生成 -->
+        </div>
+
+        <!-- 页面指示器 -->
+        <div class="page-indicator" id="pageIndicator">
+            <!-- 指示点将通过JS动态生成 -->
+        </div>
+
+        <!-- 滑动提示 -->
+        <div class="swipe-hint" id="swipeHint">
+            <span class="hint-text">→ 右滑进入下一章</span>
+            <span class="hint-icon">💫</span>
+        </div>
+
+        <!-- 音乐控制 -->
+        <div class="music-control" id="musicControl">
+            <span class="music-icon" id="musicIcon">🎵</span>
+        </div>
+    </div>
+
+    <!-- 音频元素 -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="audio/keai_nvren.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
